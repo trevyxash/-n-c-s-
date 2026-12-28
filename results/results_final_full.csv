@@ -1,0 +1,2 @@
+Model,Dataset,Features,Threshold,Use_SMOTE,Class_Weight,ROC-AUC,Precision,Recall,F1-Score,Train_Time_Min,TN,FP,FN,TP
+XGBoost,Full (590k rows),416,0.35,False,scale_pos_weight=27,0.9641416061385558,0.32246474445342677,0.8686184369707235,0.47032621511856415,5.55,106432,7543,543,3590

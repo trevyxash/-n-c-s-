@@ -1,0 +1,2 @@
+n_estimators,max_depth,learning_rate,subsample,colsample_bytree
+277,7,0.11602768359358138,0.8526949607400929,0.8684262732304446
